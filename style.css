@@ -1,0 +1,73 @@
+.nav {
+  text-align: center;
+  list-style: none;
+}
+.list {
+  display: inline-block;
+  list-style: none;
+}
+.li {
+  display: inline-block;
+  padding: 15px 25px;
+  background-color: tomato;
+}
+.an {
+  color: white;
+  text-decoration: none;
+  font-size: x-large;
+}
+
+.top {
+  text-align: center;
+  background-color: violet;
+  font-size: 20px;
+  font-family: sans-serif;
+  padding: 10px 25px;
+}
+.body {
+  text-align: center;
+  background-color: tomato;
+  padding: 15px;
+  font-size: x-large;
+  font-family: sans-serif;
+}
+
+.item-list {
+  margin-top: 20px;
+  padding: 2px 85px;
+}
+.a {
+  padding: 0 35px;
+}
+.price {
+  text-align: center;
+  font-size: x-large;
+  font-weight: bold;
+  font-family: sans-serif;
+  background-color: rgb(0, 235, 20);
+  padding: 10px 0;
+}
+.table {
+  width: 100%;
+}
+table,
+tr,
+td {
+  border: 2px solid black;
+  border-collapse: collapse;
+  text-align: center;
+}
+.th {
+  background-color: tomato;
+  font-size: x-large;
+  font-family: sans-serif;
+  color: aliceblue;
+}
+.footer {
+  text-align: center;
+  font-size: xx-large;
+  font-family: sans-serif;
+  font-weight: bold;
+  background-color: palegoldenrod;
+  padding: 10px;
+}
